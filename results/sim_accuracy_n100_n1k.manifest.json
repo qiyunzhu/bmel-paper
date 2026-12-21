@@ -1,0 +1,14 @@
+{
+  "archive_version": "0.1.0",
+  "os": "Linux-6.8.0-117-generic-x86_64-with-glibc2.39",
+  "cpu_model": "AMD Ryzen 9 9950X 16-Core Processor",
+  "logical_cpus": 32,
+  "mem_gib": 123.44,
+  "python": "3.14.2",
+  "numpy": "2.4.2",
+  "bmel": "0.4.0",
+  "skbio": "0.7.3-dev",
+  "threads": 16,
+  "fastme": "2.1.6.3",
+  "veryfasttree": "4.0.5"
+}
