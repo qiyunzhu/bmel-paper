@@ -14,6 +14,9 @@ All simulation drivers, benchmark runners, dataset manifests, hardware/software 
 bmel-paper/
 ├── VERSION                   # Benchmark archive version (0.1.0)
 ├── README.md                 # Overview, tool commands, and reproducibility guide
+├── manuscript/
+│   ├── main.pdf              # Compiled manuscript (draft)
+│   └── supplement.pdf        # Compiled supplementary material (draft)
 ├── data/
 │   ├── README.md             # AliSim simulation parameters & branch-length justification
 │   └── sim_manifest.json     # Deterministic seeds, dataset dimensions, and distance stats
